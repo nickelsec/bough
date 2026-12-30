@@ -112,6 +112,6 @@ jobs:
       # Pinned by SHA. A mutable ref on a third-party action is exactly the
       # supply chain shape worth avoiding, and `master` can break the build
       # with no change on our side.
-      - uses: securego/gosec@deb54465fea23d19a77f037e11e6589021f8501d # v2.29.0
+      - uses: securego/gosec@3e309094c05c469c5b2b2c6c07a8514f24a639f0 # v2.31.0
         with:
           args: ./...
